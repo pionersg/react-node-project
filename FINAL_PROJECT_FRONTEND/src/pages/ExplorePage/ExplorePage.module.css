@@ -1,0 +1,11 @@
+.explore{
+    display: grid;
+    gap: 4px;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 70px;
+}
+
+.explore img{
+    width: 316px;
+    height: 316px;
+}

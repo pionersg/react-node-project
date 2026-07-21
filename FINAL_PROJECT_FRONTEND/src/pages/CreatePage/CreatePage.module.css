@@ -1,0 +1,124 @@
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 285px;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
+}
+
+.modal {
+    width: 920px;
+    height: 610px;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    height: 48px;
+    border-bottom: 1px solid #dbdbdb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.header h2 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.close {
+    position: absolute;
+    right: 18px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    color: #262626;
+}
+
+.content {
+    flex: 1;
+    display: flex;
+}
+
+.left {
+    flex: 1;
+    border-right: 1px solid #dbdbdb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fafafa;
+    overflow: hidden;
+}
+
+.preview {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.upload {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.upload span {
+    color: white;
+    padding: 9px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.right {
+    width: 340px;
+    display: flex;
+    flex-direction: column;
+}
+
+.right textarea {
+    flex: 1;
+    resize: none;
+    border: none;
+    outline: none;
+    padding: 18px;
+    font-size: 15px;
+    font-family: inherit;
+    color: #262626;
+}
+
+.right textarea::placeholder {
+    color: #8e8e8e;
+}
+
+.shareBtn {
+    height: 46px;
+    border: none;
+    border-top: 1px solid #dbdbdb;
+    background: white;
+    color: #0095f6;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.shareBtn:hover {
+    background: #fafafa;
+}

@@ -1,0 +1,57 @@
+.notifications{
+    padding-top: 30px;
+    padding-left: 20px;
+}
+
+.notifications h3 {
+    font-size: 24px;
+    margin-bottom: 25px;
+    color: #262626;
+}
+
+
+.notification {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    background: #fff;
+    border: 1px solid #dbdbdb;
+    border-radius: 12px;
+    width: 290px;
+    transition: 0.2s ease;
+}
+
+
+.notification:hover {
+    background: #fafafa;
+}
+
+
+.notification img {
+    width: 45px;
+    height: 45px;
+
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+.notification span {
+    font-size: 15px;
+    color: #262626;
+}
+
+
+.notification b {
+    margin-right: 5px;
+    font-weight: 600;
+}
+
+
+.empty {
+    text-align: center;
+    color: #777;
+    margin-top: 50px;
+}

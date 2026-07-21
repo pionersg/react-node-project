@@ -1,0 +1,43 @@
+.search input{
+    width: 300px;
+    height: 30px;
+    border: 0;
+    border-radius: 8px;
+    background-color: #EFEFEF;
+    padding-left: 10px;
+}
+
+.search {
+    padding-top: 30px;
+    padding-left: 20px;
+}
+
+.users__list {
+    margin-top: 20px;
+    padding: 0;
+}
+
+.users__list li {
+    list-style: none;
+    margin-bottom: 15px;
+}
+
+.user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: black;
+}
+
+.user img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.user span {
+    font-size: 15px;
+    font-weight: 500;
+}

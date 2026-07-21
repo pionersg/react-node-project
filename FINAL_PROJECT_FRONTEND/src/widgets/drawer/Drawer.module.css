@@ -1,0 +1,51 @@
+.drawerWrapper {
+    position: absolute;
+    top: 0;
+    right: 0px;
+    bottom: 0;
+    left: 275px;
+    z-index: 1000;
+}
+
+
+.backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,.3);
+}
+
+
+.drawer {
+    position: absolute;
+    top: 0;
+    left: 10px;
+    width: 370px;
+    height: 100%;
+    background: white;
+    border-radius: 0 20px 20px 0;
+    z-index: 1001;
+}
+
+.closeBtn {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 50%;
+    background: transparent;
+    font-size: 22px;
+    font-weight: 300;
+    cursor: pointer;
+    color: #000;
+    transition: background .2s ease;
+}
+
+
+.closeBtn:hover {
+    background: #f2f2f2;
+}

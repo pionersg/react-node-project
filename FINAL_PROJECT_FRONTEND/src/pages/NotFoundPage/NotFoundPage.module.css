@@ -1,0 +1,19 @@
+.notfound{
+    display: flex;
+    gap: 30px;
+    margin: 30px 90px 30px 90px;
+}
+.notfound__left img{
+    height: 450px;
+}
+
+.notfound__right{
+    margin-top: 40px;
+}
+
+.notfound__right p{
+    font-size: 12px;
+    color: #737373;
+    width: 345px;
+    line-height: 1.5;
+}

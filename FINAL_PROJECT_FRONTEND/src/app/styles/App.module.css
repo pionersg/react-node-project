@@ -1,0 +1,21 @@
+.app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.layout {
+    position: relative;
+
+    display: flex;
+    flex: 1;
+
+    min-height: 740px;
+}
+
+
+.content {
+    flex: 1;
+    padding: 40px 20px 0;
+}
